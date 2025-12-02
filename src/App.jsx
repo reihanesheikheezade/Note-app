@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="w-full">
       <AddNewTodo />
-      {/* <TodoList /> */}
+      <TodoList />
     </div>
   );
 }
