@@ -1,12 +1,13 @@
-
-
+import AddNewTodo from "./component/AddNewTodo";
+import TodoList from "./component/TodoList";
 
 function App() {
-return(
-  <div className="bg-red-100"></div>
-)
-
-  
+  return (
+    <div className="w-full">
+      <AddNewTodo />
+      {/* <TodoList /> */}
+    </div>
+  );
 }
 
-export default App
+export default App;
